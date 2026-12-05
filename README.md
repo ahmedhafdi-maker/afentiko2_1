@@ -1,3 +1,17 @@
+# Afentiko21 — install in one line
+
+**Mac (any Mac, M1 to M4 or Intel) and Linux.** Open the **Terminal** app, paste this line, press Enter:
+
+```
+curl -fsSL https://github.com/ahmedhafdi-maker/afentiko2_1/releases/latest/download/install.sh | sh
+```
+
+When it finishes, paste the two lines it shows you. That is all: no security pop-up, nothing to unlock.
+
+**Windows:** download `afentiko-windows-x64.exe` from the Releases page and follow the Windows steps below.
+
+---
+
 # Smart Vibe Coding — build Hanout Shop with an AI agent
 
 ALX hub · Saturday 5 December 2026 · 13:00–15:00
